@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opencswap"
+version = "0.1.0"
+description = "Multi-account switcher, usage monitor, and auto-switch daemon for OpenCode"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+ocswap = "opencswap.cli:main"
+opencswap = "opencswap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["opencswap*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,24 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "XMacTahoe"
+      }
+    ],
+    "Name": "OpenCode Go Usage",
+    "Id": "org.xmactahoe.opencode-usage",
+    "Description": "Multi-account gauges, login, and auto-switch controls for OpenCode Go",
+    "Category": "System Information",
+    "Icon": "speedometer",
+    "EnabledByDefault": true,
+    "License": "MIT",
+    "ServiceTypes": [
+      "Plasma/Applet"
+    ],
+    "Version": "2.0",
+    "Website": "https://opencode.ai"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml",
+  "KPackageStructure": "Plasma/Applet"
+}
